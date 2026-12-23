@@ -1,0 +1,38 @@
+# Git metadata
+.git
+.gitignore
+
+# Environment files and secrets
+**/.env
+**/.env.*
+**/token.txt
+**/*.pem
+**/*.key
+**/secrets/
+
+# Private development documents
+**/[Cc][Oo][Dd][Ii][Nn][Gg]-[Hh][Aa][Nn][Dd][Oo][Ff][Ff].[Mm][Dd]
+
+# Python environments and caches
+**/.venv
+**/venv
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.ruff_cache
+**/.mypy_cache
+
+# Coverage reports
+**/.coverage
+**/htmlcov
+
+# Local database files
+postgres_data/
+
+# Editor and operating system files
+.vscode
+.idea
+**/.DS_Store
+
+# Logs
+**/*.log
